@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Live gratuita · Conrado de Sá · quarta 09/12, 19h</title>
+<meta name="description" content="Live gratuita no Google Meet, quarta 09/12 às 19h: exercícios de meditação, respiração e corpo, e como eu evoluí 10x nos últimos 5 anos com meditações simples.">
+<meta name="theme-color" content="#ecebe8">
+<link rel="canonical" href="https://condzmethod.com/live/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://condzmethod.com/live/">
+<meta property="og:title" content="Live gratuita · quarta 09/12, 19h">
+<meta property="og:description" content="Exercícios pra evolução mental, espiritual e física. Como eu evoluí 10x nos últimos 5 anos com meditações simples.">
+<meta property="og:image" content="https://condzmethod.com/live/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://condzmethod.com/live/og.jpg">
+<link rel="icon" type="image/svg+xml" href="/evolucao/favicon.svg">
+<!--
+  Inscrição da live gratuita (03/12/2026). Arquivo único. Fontes e pintura vêm da pasta /evolucao/ do mesmo site.
+  O formulário manda pro Apps Script "Live · inscrições" (conta conrado@doti.gg), que põe o e-mail na lista de convidados
+  do evento da live (o Google manda o convite com o Meet) e grava a linha na planilha. Código em ~/Otto/potencial/live/.
+  Próxima live: trocar DATA/textos aqui e LIVE no script.
+-->
+<style>
+@font-face{font-family:'Geist';src:url(/evolucao/fonts/geist.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Geist Mono';src:url(/evolucao/fonts/geist-mono.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Newsreader';src:url(/evolucao/fonts/newsreader-display.woff2) format('woff2');font-weight:400;font-display:swap}
+:root{--fundo:#ecebe8;--cartao:#f7f6f4;--placa:#efede8;--linha:#dad7d1;--tinta:#1d1c1a;--tinta2:#5c5852;--cinza:#6f6a63;--acento:#8a3324;--rot-escuro:#d9a594;
+  --sans:'Geist',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;--mono:'Geist Mono',ui-monospace,Menlo,monospace;--serif:'Newsreader',Georgia,serif;--lado:clamp(16px,4vw,48px)}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;background:var(--fundo)}
+body{margin:0;color:var(--tinta);font:400 17px/1.55 var(--sans);-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(rgba(29,28,26,.07) 1px,transparent 1.4px);background-size:22px 22px}
+h1,h2,p,ul,figure{margin:0}
+ul{padding:0;list-style:none}
+a{color:inherit;text-underline-offset:3px}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--acento);outline-offset:3px;border-radius:6px}
+.topo{height:64px;padding:0 var(--lado);display:flex;align-items:center;justify-content:space-between}
+.marca{font:700 21px/1 var(--sans);letter-spacing:-.04em;text-decoration:none}
+.por{font:400 15px/1 var(--sans);color:var(--cinza)}
+main{width:min(1120px,100% - 2*var(--lado));margin:8px auto 48px;display:grid;gap:18px}
+.cartao{background:var(--cartao);border:1px solid var(--linha);border-radius:18px;box-shadow:0 30px 60px -42px rgba(0,0,0,.5)}
+.escuro{background:var(--tinta);border-color:var(--tinta);color:var(--cartao)}
+.rotulo{font:500 14.5px/1.35 var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--acento)}
+.escuro .rotulo{color:var(--rot-escuro)}
+.miudo{font-size:15px;line-height:1.5;color:var(--cinza)}
+.escuro .miudo{color:rgba(247,246,244,.66)}
+.hero{display:grid;overflow:hidden}
+.hero .arte{height:200px;background:var(--placa)}
+.hero .arte img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero .txt{padding:26px 22px 28px;display:grid;gap:14px;align-content:start}
+.selo{justify-self:start;display:inline-flex;gap:8px;align-items:center;padding:7px 12px;border-radius:99px;background:var(--acento);color:#fff;font:600 14.5px/1 var(--sans)}
+h1{font:600 clamp(30px,6.2vw,50px)/1.04 var(--sans);letter-spacing:-.035em}
+h1 em{font:400 1.08em/1 var(--serif);font-style:normal;letter-spacing:-.01em}
+.quando{display:flex;flex-wrap:wrap;gap:8px 18px;font:600 18px/1.3 var(--sans)}
+.quando span{white-space:nowrap}
+.lead{font-size:18px;color:var(--tinta2);max-width:560px}
+.grade{display:grid;gap:18px}
+.bloco{padding:24px 22px;display:grid;gap:14px;align-content:start}
+.lista li{display:grid;grid-template-columns:30px 1fr;gap:10px;padding:12px 0;border-top:1px solid var(--linha)}
+.lista li:first-child{border-top:0;padding-top:2px}
+.lista b{display:block;font-weight:600}
+.n{font:500 15px/1.6 var(--mono);color:var(--acento)}
+form{display:grid;gap:14px}
+label{display:grid;gap:6px;font:500 15px/1.3 var(--sans)}
+label small{font-weight:400;color:rgba(247,246,244,.6)}
+input,select{width:100%;min-height:52px;padding:12px 14px;border-radius:12px;border:1px solid #47443f;background:#2c2b28;color:var(--cartao);font:400 17px/1.3 var(--sans)}
+input::placeholder{color:rgba(247,246,244,.45)}
+input:focus,select:focus{outline:2px solid var(--rot-escuro);outline-offset:1px}
+.armadilha{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.btn{display:flex;align-items:center;justify-content:center;min-height:58px;padding:10px 26px;border:0;border-radius:12px;background:var(--acento);color:#fff;font:600 18px/1.2 var(--sans);cursor:pointer;text-decoration:none}
+.btn:hover{filter:brightness(1.15)}
+.btn[disabled]{opacity:.6;cursor:default}
+.btn.claro{background:var(--cartao);color:var(--tinta)}
+.erro{color:#ffb4a3;font-size:15px}
+.ok{display:grid;gap:14px}
+.ok h2{font:600 26px/1.15 var(--sans);letter-spacing:-.02em}
+.rodape{text-align:center;padding:8px var(--lado) 32px}
+@media (min-width:900px){
+  .hero{grid-template-columns:1fr 1.15fr;min-height:420px}
+  .hero .arte{height:auto}
+  .hero .txt{padding:44px 44px 40px;align-content:center}
+  .grade{grid-template-columns:1.05fr .95fr}
+  .bloco{padding:34px 36px}
+}
+</style>
+</head>
+<body>
+<header class="topo"><a class="marca" href="/links/">Conrado de Sá</a><span class="por">@conrado_desa</span></header>
+<main>
+  <section class="cartao hero">
+    <figure class="arte"><img src="/evolucao/img/caminhante.webp" width="880" height="1100" alt="Pintura: um homem de costas, no alto de uma rocha, olha um mar de névoa." fetchpriority="high"></figure>
+    <div class="txt">
+      <span class="selo">Live gratuita</span>
+      <h1>Exercícios pra evolução mental, espiritual e <em>física</em></h1>
+      <p class="quando"><span>Quarta, 09/12</span><span>19h (Brasília)</span><span>Google Meet</span></p>
+      <p class="lead">Como eu evoluí 10x nos últimos 5 anos com meditações simples, e como você pode fazer o mesmo.</p>
+      <a class="btn" href="#inscricao">Quero participar</a>
+    </div>
+  </section>
+
+  <div class="grade">
+    <section class="cartao bloco">
+      <p class="rotulo">O que vai ter</p>
+      <ul class="lista">
+        <li><span class="n">01</span><div><b>Meditação e respiração guiadas</b><span class="miudo">Exercícios simples, sentado, em casa. Você faz junto comigo.</span></div></li>
+        <li><span class="n">02</span><div><b>Exercícios pro corpo</b><span class="miudo">Movimentos curtos, sem equipamento.</span></div></li>
+        <li><span class="n">03</span><div><b>O que eu faço todo dia</b><span class="miudo">As práticas que eu uso há 5 anos e o que mudou na minha mente, no meu corpo e no meu trabalho.</span></div></li>
+        <li><span class="n">04</span><div><b>Perguntas</b><span class="miudo">No fim eu abro o microfone pra quem quiser perguntar.</span></div></li>
+      </ul>
+      <p class="miudo">Câmera e microfone dos participantes ficam fechados no começo. Dura cerca de 1 hora.</p>
+    </section>
+
+    <section class="cartao escuro bloco" id="inscricao">
+      <div id="formulario">
+        <form id="f" novalidate>
+          <p class="rotulo">Inscrição</p>
+          <p class="miudo">O convite com o link do Meet chega no seu e-mail e entra na sua agenda do Google.</p>
+          <label>Nome<input name="nome" autocomplete="given-name" required maxlength="80" placeholder="Seu nome"></label>
+          <label>E-mail <small>(de preferência Gmail)</small><input name="email" type="email" autocomplete="email" inputmode="email" required maxlength="120" placeholder="voce@gmail.com"></label>
+          <label>WhatsApp <small>(opcional, pro lembrete)</small><input name="whats" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="(11) 99999-9999"></label>
+          <label>O que você mais quer evoluir agora?
+            <select name="area"><option value="">Escolha</option><option>Mente</option><option>Espírito</option><option>Corpo</option><option>Tudo junto</option></select>
+          </label>
+          <div class="armadilha" aria-hidden="true"><label>Site<input name="site" tabindex="-1" autocomplete="off"></label></div>
+          <p class="erro" id="erro" role="alert" hidden></p>
+          <button class="btn" id="enviar" type="submit">Garantir minha vaga</button>
+          <p class="miudo">Seus dados servem pra mandar o convite e avisar das próximas lives. Nada é vendido nem repassado. Pra sair, é só responder qualquer e-mail pedindo.</p>
+        </form>
+      </div>
+      <div class="ok" id="ok" hidden>
+        <p class="rotulo">Inscrição feita</p>
+        <h2>Te vejo quarta, 09/12, às 19h.</h2>
+        <p class="miudo">O convite do Google Agenda foi pro seu e-mail. Se não aparecer em alguns minutos, olhe o spam ou a aba Promoções.</p>
+        <a class="btn claro" id="meet" href="#" target="_blank" rel="noopener" hidden>Link do Meet</a>
+        <a class="btn" id="agenda" href="#" target="_blank" rel="noopener">Adicionar à minha agenda</a>
+        <p class="miudo">No celular, instale o app Google Meet antes da live.</p>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="rodape"><p class="miudo">Conrado de Sá · <a href="https://www.instagram.com/conrado_desa/">@conrado_desa</a></p></footer>
+<script>
+(function () {
+  var ENDPOINT = 'https://script.google.com/macros/s/AKfycbzUAR6TwFOosurD8XMTus_0nBykW27p22LzQxsM3akmfh2-YiWbivuvypwf_8wiGd9uhg/exec'; // app da Web do Apps Script "Live · inscrições" (conrado@doti.gg)
+  var TITULO = 'Live gratuita com Conrado de Sá';
+  var INICIO = '20261209T220000Z', FIM = '20261209T230000Z'; // 19h–20h em Brasília
+  var f = document.getElementById('f'), erro = document.getElementById('erro'), bt = document.getElementById('enviar');
+  var origem = new URLSearchParams(location.search).get('o') || 'direto';
+
+  function linkAgenda(meet) {
+    var p = new URLSearchParams({ action: 'TEMPLATE', text: TITULO, dates: INICIO + '/' + FIM,
+      details: 'Live gratuita no Google Meet.' + (meet ? '\n' + meet : '\nO link do Meet está no convite que chegou no seu e-mail.'), location: meet || 'Google Meet' });
+    return 'https://calendar.google.com/calendar/render?' + p.toString();
+  }
+  function mostra(msg) { erro.textContent = msg; erro.hidden = false; }
+
+  f.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    erro.hidden = true;
+    var d = { nome: f.nome.value.trim(), email: f.email.value.trim(), whats: f.whats.value.trim(), area: f.area.value, site: f.site.value, origem: origem };
+    if (d.nome.length < 2) return mostra('Escreve seu nome.');
+    if (!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(d.email)) return mostra('Confere o e-mail.');
+    if (!ENDPOINT) return mostra('Inscrição ainda não abriu. Tenta de novo daqui a pouco.');
+    bt.disabled = true; bt.textContent = 'Enviando...';
+    fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=UTF-8' }, body: JSON.stringify(d), credentials: 'omit' })
+      .then(function (r) { return r.json(); })
+      .then(function (r) {
+        if (!r.ok) {
+          bt.disabled = false; bt.textContent = 'Garantir minha vaga';
+          return mostra(r.erro === 'email' ? 'Confere o e-mail.' : r.erro === 'lotado' ? 'As vagas dessa live acabaram.' : 'Não deu certo. Tenta de novo.');
+        }
+        document.getElementById('formulario').hidden = true;
+        document.getElementById('ok').hidden = false;
+        if (r.meet) { var m = document.getElementById('meet'); m.href = r.meet; m.hidden = false; }
+        document.getElementById('agenda').href = linkAgenda(r.meet);
+      })
+      .catch(function () { bt.disabled = false; bt.textContent = 'Garantir minha vaga'; mostra('Sem conexão. Tenta de novo.'); });
+  });
+})();
+</script>
+</body>
+</html>
