@@ -2,30 +2,21 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Canal Evolução diária · Conrado de Sá</title>
 <meta name="robots" content="noindex">
-<title>Mente em Dia · WhatsApp</title>
-<!-- Link curto da bio: condzmethod.com/canal → WhatsApp do bot com a mensagem pronta.
-     ?o=st (ou outra origem de até 6 letras) troca o "· IG" do fim da mensagem, pra saber de onde a pessoa veio. -->
-<noscript><meta http-equiv="refresh" content="0; url=https://wa.me/5511955079674?text=Oi!%20Quero%20conhecer%20o%20Mente%20em%20Dia%20%C2%B7%20IG"></noscript>
-<style>
-  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f4efe6; color: #1c1b19; font: 17px/1.5 -apple-system, system-ui, sans-serif; }
-  a { display: inline-block; padding: 14px 22px; border-radius: 12px; background: #2f5d4a; color: #fff; font-weight: 600; text-decoration: none; }
-  p { margin: 0 0 16px; text-align: center; }
-</style>
-</head>
-<body>
-<main>
-  <p>Abrindo o WhatsApp…</p>
-  <p><a id="ir" href="https://wa.me/5511955079674?text=Oi!%20Quero%20conhecer%20o%20Mente%20em%20Dia%20%C2%B7%20IG">Abrir o WhatsApp</a></p>
-</main>
+<!-- 09/12: atalho pro canal Evolução diária (a Meta não deixa botão de modelo apontar direto pro WhatsApp). ?o= = origem. -->
+<noscript><meta http-equiv="refresh" content="0;url=https://whatsapp.com/channel/0029Vb95IPULSmbemHiDON0d"></noscript>
 <script>
-  (function () {
-    var o = (new URLSearchParams(location.search).get('o') || 'IG').replace(/[^A-Za-z0-9]/g, '').slice(0, 6).toUpperCase() || 'IG';
-    var url = 'https://wa.me/5511955079674?text=' + encodeURIComponent('Oi! Quero conhecer o Mente em Dia · ' + o);
-    document.getElementById('ir').href = url;
-    location.replace(url);
-  })();
+(function(){
+  var url='https://whatsapp.com/channel/0029Vb95IPULSmbemHiDON0d';
+  var o=(new URLSearchParams(location.search).get('o')||'direto').replace(/[^a-z0-9-]/gi,'').slice(0,20).toLowerCase();
+  try{var d=new Date(Date.now()-108e5).toISOString().slice(0,10),u='0';try{if(localStorage.getItem('cz_v_canal')!==d){localStorage.setItem('cz_v_canal',d);u='1';}}catch(e){}
+    if(navigator.sendBeacon)navigator.sendBeacon('https://whats-evolucao.built-bot.workers.dev/v?p=canal&o='+o+'&u='+u);}catch(e){}
+  location.replace(url);
+})();
 </script>
-</body>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#ecebe8;color:#1d1c1a;font:500 17px/1.5 system-ui,-apple-system,sans-serif;text-align:center;padding:20px}a{color:#8a3324}</style>
+</head>
+<body><p>Abrindo o canal…<br><a href="https://whatsapp.com/channel/0029Vb95IPULSmbemHiDON0d">Toque aqui se não abrir</a></p></body>
 </html>
