@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Pagamento confirmado · Sessão individual de 1 hora</title>
-<meta name="description" content="Escolha o dia e o horário da sua sessão individual de 1 hora.">
+<title>Pagamento confirmado · Sessão de Mentalidade</title>
+<meta name="description" content="Escolha o dia e o horário da sua Sessão de Mentalidade de 30 minutos.">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#ecebe8">
@@ -129,7 +129,8 @@ main{display:grid;gap:16px}
     <section class="pago">
       <p class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Pagamento confirmado</p>
       <h1>Agora escolhe o seu horário.</h1>
-      <p><b>Sessão individual de 1 hora, por vídeo.</b> De segunda a sexta, entre 14h e 17h, no horário de Brasília.</p>
+      <p><b>Sessão de Mentalidade, 30 minutos, por vídeo.</b> De segunda a sexta, entre 14h e 17h, no horário de Brasília.</p>
+      <p id="m30" hidden><b>Mentoria de 30 dias:</b> marca agora a 1ª sessão. As outras 3 você marca pelo mesmo botão, uma por semana. Guarda este link ou o e-mail.</p>
       <a class="btn" id="agenda" href="https://calendar.app.google/4va5g6JJCQizzVJ36" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
         Escolher meu horário
@@ -142,7 +143,7 @@ main{display:grid;gap:16px}
       <div class="arte"><img src="../img/rosto.webp" width="594" height="720" alt="Gravura antiga de um rosto sereno, olhando de frente." decoding="async"></div>
       <figcaption>
         <p class="rot">Só você e eu</p>
-        <b>Uma hora, por vídeo, no Google Meet</b>
+        <b>30 minutos, por vídeo, no Google Meet</b>
         <span>Dá pra entrar pelo celular ou pelo computador.</span>
       </figcaption>
     </figure>
@@ -176,6 +177,7 @@ main{display:grid;gap:16px}
       <p><b>Deu algum problema?</b> Me chama no direct <a href="https://www.instagram.com/conrado_desa/">@conrado_desa</a> com o <span class="nw">e-mail</span> que você usou no pagamento.</p>
     </section>
   </main>
+<script>if(/[?&]m=30dias/.test(location.search)){document.getElementById('m30').hidden=false;document.querySelector('h1').textContent='Agora marca a sua 1ª sessão.';}</script>
 
   <footer class="rodape">
     <p>Pagamento processado pelo Stripe. Agenda e chamada pelo Google. <a href="../privacidade.html">Privacidade</a></p>

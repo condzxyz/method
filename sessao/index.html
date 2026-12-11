@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sessão individual de 1 hora · Conrado de Sá</title>
-<meta name="description" content="Uma hora por vídeo, só você e eu, pra olhar a sua situação de perto e sair com um plano simples de práticas pras próximas semanas. R$ 297, Pix ou cartão.">
+<title>Sessão de Mentalidade · Conrado de Sá</title>
+<meta name="description" content="30 minutos por vídeo com o Conrado. Perguntas sobre a sua mente, o seu corpo e a sua prática espiritual, e exercícios pra semana seguinte. R$ 297, Pix ou cartão.">
 <link rel="canonical" href="https://condzmethod.com/sessao/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Conrado de Sá">
-<meta property="og:title" content="Sessão individual de 1 hora · Conrado de Sá">
-<meta property="og:description" content="Uma hora por vídeo, só você e eu. Você sai com um plano simples de práticas pras próximas semanas.">
+<meta property="og:title" content="Sessão de Mentalidade · Conrado de Sá">
+<meta property="og:description" content="30 minutos por vídeo, só você e eu. Você sai com exercícios pra semana seguinte.">
 <meta property="og:url" content="https://condzmethod.com/sessao/">
 <meta property="og:image" content="https://condzmethod.com/sessao/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -20,7 +20,9 @@
 <meta name="theme-color" content="#ecebe8">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <!--
-  Página de venda da sessão individual de 1 hora (20/11/2026). Vai pra condzmethod.com/sessao/.
+  Página de venda da sessão individual (20/11/2026). 11/12/2026: virou Sessão de Mentalidade, 30 min, R$ 297, + Mentoria de 30 dias
+  (4 sessões, de R$ 1.500 por R$ 1.197, seção #mentoria;
+  Stripe prod_Vn5UVGMPhuGQFi, price_1UlVJzIKgGxRhu8sJvkTwvvk, link plink_1UlVK8IKgGxRhu8sM1FXaho8, redireciona pra agendar/?m=30dias). Vai pra condzmethod.com/sessao/.
   Pasta autocontida: index.html, privacidade.html, favicon.svg, og.jpg, fonts/, img/ e agendar/ (pra onde o Stripe
   redireciona depois do pagamento). Mesma família visual da página do Desafio (condzmethod.com/desafio/).
   O link de compra aparece em três botões (class="btn comprar"): pra trocar, procure por buy.stripe.com.
@@ -74,7 +76,8 @@ img,svg{display:block;max-width:100%}
 /* ---------- topo: só o nome, sem símbolo ---------- */
 .topo{height:60px;display:flex;align-items:center;justify-content:space-between}
 .marca{font:700 21px/1 var(--sans);letter-spacing:-.04em}
-.por{font-size:15px;color:var(--cinza)}
+.por{font-size:15px;color:var(--cinza);white-space:nowrap}
+@media (max-width:480px){.marca{font-size:18px}.por{font-size:13.5px}}
 
 /* ---------- hero ---------- */
 .hero{overflow:hidden}
@@ -137,6 +140,14 @@ img,svg{display:block;max-width:100%}
 .final h2{margin-top:8px;font:700 29px/1.05 var(--sans);letter-spacing:-.035em}
 .final h2 em{display:block;font-style:normal;color:var(--acento)}
 
+/* ---------- mentoria de 30 dias ---------- */
+.mentoria{margin-top:16px;padding:20px;display:grid;gap:18px}
+.mentoria .intro{margin-top:0}
+.mentoria .lista{margin-top:16px}
+.mentoria .lado{display:grid;gap:12px;align-content:start}
+.de{font-size:16px;color:var(--tinta2)}
+.de s{color:var(--cinza)}
+@media (min-width:900px){.mentoria{padding:30px 34px;grid-template-columns:minmax(0,1fr) 340px;gap:20px 44px;align-items:center}.mentoria .btn{justify-self:start}}
 /* ---------- rodapé ---------- */
 .rodape{margin-top:36px;padding-bottom:44px;display:grid;gap:12px;font-size:14.5px;line-height:1.5;color:var(--cinza)}
 .rodape nav{display:flex;flex-wrap:wrap;gap:8px 20px}
@@ -198,7 +209,7 @@ img,svg{display:block;max-width:100%}
 <body>
 <div class="wrap">
   <header class="topo">
-    <div class="marca">Evolução Mental</div>
+    <div class="marca">Sessão de Mentalidade</div>
     <span class="por">por Conrado de Sá</span>
   </header>
 
@@ -207,20 +218,20 @@ img,svg{display:block;max-width:100%}
     <section class="cartao sombra hero">
       <div class="h-arte"><img src="img/rosto.webp" width="594" height="720" alt="Gravura antiga de um rosto sereno, olhando de frente." fetchpriority="high" decoding="async"></div>
       <div class="h-txt">
-        <p class="rot">Sessão individual · 1 hora</p>
-        <h1>Uma hora comigo, <em>só você e eu.</em></h1>
-        <p class="lead">Uma conversa por vídeo pra olhar de perto o que está acontecendo com você e sair com um plano simples de práticas pras próximas semanas.</p>
+        <p class="rot">Sessão individual · 30 minutos</p>
+        <h1>30 minutos comigo, <em>só você e eu.</em></h1>
+        <p class="lead">Uma conversa por vídeo. Eu faço perguntas sobre a sua mente, o seu corpo e a sua prática espiritual, a gente escolhe o que trabalhar agora e você sai com exercícios pra semana seguinte.</p>
         <ul class="lista">
           <li>No Google Meet, de segunda a sexta, entre 14h e 17h</li>
-          <li>Pra quem fez o teste e quer ajuda pra aplicar, ou pra quem está travado numa situação agora</li>
-          <li>Você sai com um plano de práticas feito em cima da sua situação</li>
+          <li>Pra quem quer evoluir a mente, o corpo e a prática espiritual e não sabe por onde começar</li>
+          <li>Você sai com exercícios feitos em cima da sua situação</li>
         </ul>
         <div class="compra">
           <p class="preco"><b>R$ 297</b><span>pagamento único · Pix ou cartão</span></p>
-          <a class="btn comprar" href="https://buy.stripe.com/bJe00k8A475gdENcMKbsc0i?locale=pt-BR">Quero a sessão de 1 hora <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          <a class="btn comprar" href="https://buy.stripe.com/bJe00k8A475gdENcMKbsc0i?locale=pt-BR">Quero a sessão de 30 min <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
           <p class="miudo">Depois de pagar, você escolhe o dia e o horário.</p>
         </div>
-        <a class="alt" href="https://condzmethod.com/evolucao/?o=sessao">Ainda não fez o teste? Faz de graça antes</a>
+        <a class="alt" href="#mentoria">Quer acompanhamento por 30 dias? Veja a mentoria</a>
       </div>
       <figure class="h-quadro" aria-hidden="true">
         <img src="img/rosto.webp" width="594" height="720" alt="" loading="lazy" decoding="async">
@@ -230,15 +241,35 @@ img,svg{display:block;max-width:100%}
 
     <!-- ============ O QUE É ============ -->
     <div class="sec"><h2>O que é</h2></div>
-    <p class="intro">Uma hora por vídeo, só você e eu. Você me conta o que está acontecendo, eu pergunto, e a gente escolhe junto o que faz sentido praticar agora. <b>Você sai com um plano simples de práticas pras próximas semanas, feito em cima da sua situação.</b></p>
+    <p class="intro">30 minutos por vídeo, só você e eu. Eu faço várias perguntas pra entender a sua rotina, o que ocupa a sua cabeça e o que você já tentou. Depois a gente escolhe junto o que faz sentido praticar agora. <b>Você sai com exercícios pra semana seguinte, feitos em cima da sua situação.</b></p>
+
+    <!-- ============ O QUE A GENTE OLHA ============ -->
+    <div class="sec"><h2>O que a gente olha</h2><span>mente, corpo e espírito</span></div>
+    <div class="quem">
+      <div class="cartao">
+        <p class="rot">Mente</p>
+        <h3>O que ocupa a sua cabeça</h3>
+        <p>Pensamento acelerado, foco, disciplina, uma decisão que não sai. Você leva exercícios de atenção e de escrita pra fazer no dia a dia.</p>
+      </div>
+      <div class="cartao">
+        <p class="rot">Corpo</p>
+        <h3>Sono, treino e respiração</h3>
+        <p>Como está a sua rotina de corpo hoje e o que dá pra mudar na próxima semana sem virar a vida do avesso.</p>
+      </div>
+      <div class="cartao">
+        <p class="rot">Espírito</p>
+        <h3>A sua prática diária</h3>
+        <p>Meditação, leitura dos textos antigos, silêncio. A gente monta uma prática que cabe no seu dia, de 5 a 15 minutos.</p>
+      </div>
+    </div>
 
     <!-- ============ PRA QUEM É ============ -->
     <div class="sec"><h2>Pra quem é</h2></div>
     <div class="quem">
       <div class="cartao">
-        <p class="rot">Fez o teste</p>
-        <h3>Você quer ajuda pra aplicar o seu resultado</h3>
-        <p>O teste mostrou onde você mais pode evoluir. Na sessão a gente olha o resultado junto e decide por onde começar, dentro da sua rotina de verdade.</p>
+        <p class="rot">Quer começar</p>
+        <h3>Você não sabe por onde começar</h3>
+        <p>Quer meditar, treinar, ler, mudar a rotina, e tudo parece começar ao mesmo tempo. A gente escolhe o primeiro passo dentro da sua rotina de verdade.</p>
       </div>
       <div class="cartao">
         <p class="rot">Está travado</p>
@@ -255,7 +286,7 @@ img,svg{display:block;max-width:100%}
     <!-- ============ COMO FUNCIONA ============ -->
     <div class="sec"><h2>Como funciona</h2><span>três passos</span></div>
     <ol class="cartao passos">
-      <li><b>Você paga</b><span>R$ 297, no Pix ou no cartão. Pagamento único.</span></li>
+      <li><b>Você paga</b><span>R$ 297, no Pix ou no cartão. Pagamento único pela sessão de 30 minutos.</span></li>
       <li><b>Escolhe o horário</b><span>Logo depois do pagamento abre a minha agenda. Você escolhe o dia e a hora, de segunda a sexta, entre 14h e 17h.</span></li>
       <li><b>Recebe o link do Meet no <span class="nw">e-mail</span></b><span>O convite chega no seu <span class="nw">e-mail</span> com o link da chamada. Na hora marcada, é só entrar, pelo celular ou pelo computador.</span></li>
     </ol>
@@ -264,8 +295,8 @@ img,svg{display:block;max-width:100%}
     <section class="meio">
       <div>
         <p class="rot">O que você leva</p>
-        <h2>Um plano simples de práticas pras próximas semanas</h2>
-        <p class="txt">Feito em cima da sua situação. Você sai da sessão com ele.</p>
+        <h2>Exercícios pra semana seguinte</h2>
+        <p class="txt">Feitos em cima do que você me contou. No fim da sessão eu te passo por escrito.</p>
       </div>
       <ul class="lista">
         <li>Pix ou cartão, pagamento único</li>
@@ -273,16 +304,37 @@ img,svg{display:block;max-width:100%}
         <li>Desistiu antes da sessão? Você tem 7 dias pra pedir o dinheiro de volta</li>
       </ul>
       <div class="lado">
-        <p class="preco"><b>R$ 297</b><span>uma hora, por vídeo</span></p>
-        <a class="btn vivo comprar" href="https://buy.stripe.com/bJe00k8A475gdENcMKbsc0i?locale=pt-BR">Quero a sessão de 1 hora <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <p class="preco"><b>R$ 297</b><span>30 minutos, por vídeo</span></p>
+        <a class="btn vivo comprar" href="https://buy.stripe.com/bJe00k8A475gdENcMKbsc0i?locale=pt-BR">Quero a sessão de 30 min <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
       </div>
     </section>
 
+
+    <!-- ============ MENTORIA DE 30 DIAS ============ -->
+    <div class="sec" id="mentoria"><h2>Mentoria de 30 dias</h2><span>pra quem quer acompanhamento</span></div>
+    <section class="cartao sombra mentoria">
+      <div>
+        <p class="intro">Uma sessão de 30 minutos por semana, durante 30 dias. <b>Toda semana você recebe exercícios novos, e na sessão seguinte a gente vê o que funcionou e ajusta.</b></p>
+        <ul class="lista">
+          <li>4 sessões de 30 minutos por vídeo, uma por semana</li>
+          <li>Exercícios pra mente, o corpo e a prática espiritual a cada semana</li>
+          <li>Mesmos horários: segunda a sexta, entre 14h e 17h</li>
+          <li>Você pode começar pela sessão avulsa e decidir depois</li>
+        </ul>
+      </div>
+      <div class="lado">
+        <p class="de">De <s>R$ 1.500</s> por</p>
+        <p class="preco"><b>R$ 1.197</b><span>4 sessões · Pix ou cartão</span></p>
+        <a class="btn comprar-mentoria" href="https://buy.stripe.com/7sY3cw2bG0GS6cl142bsc0p?locale=pt-BR">Quero a mentoria de 30 dias <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <p class="miudo">Depois de pagar, você marca a 1ª sessão. Dúvidas? <a class="alt" href="/w?p=mentoria&amp;o=sessao">Me chama no WhatsApp</a></p>
+      </div>
+    </section>
     <!-- ============ PERGUNTAS + COMPRA (fim) ============ -->
     <div class="sec"><h2>Perguntas frequentes</h2></div>
     <div class="fim">
       <div class="cartao faq">
-        <details><summary>Como é a sessão?</summary><p>Uma chamada de vídeo de 1 hora no Google Meet, só você e eu. Dá pra entrar pelo celular ou pelo computador. Vale estar num lugar tranquilo, onde você consiga falar à vontade.</p></details>
+        <details><summary>Como é a sessão?</summary><p>Uma chamada de vídeo de 30 minutos no Google Meet, só você e eu. Eu faço perguntas, a gente escolhe o que trabalhar e no fim eu te passo os exercícios. Dá pra entrar pelo celular ou pelo computador. Vale estar num lugar tranquilo, onde você consiga falar à vontade.</p></details>
+        <details><summary>Qual a diferença entre a sessão e a mentoria?</summary><p>A sessão é uma conversa de 30 minutos com exercícios pra semana seguinte. A mentoria são 4 sessões, uma por semana durante 30 dias, com exercícios novos a cada semana e ajuste do que não funcionou. Dá pra começar pela sessão e decidir depois.</p></details>
         <details><summary>Quais são os horários?</summary><p>De segunda a sexta, entre 14h e 17h, no horário de Brasília. Você vê os horários livres e escolhe logo depois de pagar.</p></details>
         <details><summary>Como chega o link do Meet?</summary><p>Quando você marca o horário, o convite com o link chega no <span class="nw">e-mail</span> que você informou na agenda. Usa o mesmo <span class="nw">e-mail</span> do pagamento. Se não achar, olha o spam.</p></details>
         <details><summary>Fechei a página depois de pagar. E agora?</summary><p>O link da agenda também vai pro <span class="nw">e-mail</span> que você usou no pagamento. Olha o spam. Se não estiver lá, me chama no direct <a href="https://www.instagram.com/conrado_desa/">@conrado_desa</a>.</p></details>
@@ -294,11 +346,11 @@ img,svg{display:block;max-width:100%}
         <div class="f-arte"><img src="img/caminhante-faixa.webp" width="800" height="448" alt="" loading="lazy" decoding="async"></div>
         <div class="f-txt">
           <div>
-            <p class="rot">Sessão individual · 1 hora</p>
-            <h2>Uma hora comigo, <em>só você e eu.</em></h2>
+            <p class="rot">Sessão de Mentalidade · 30 min</p>
+            <h2>30 minutos comigo, <em>só você e eu.</em></h2>
           </div>
           <p class="preco"><b>R$ 297</b><span>pagamento único · Pix ou cartão</span></p>
-          <a class="btn comprar" href="https://buy.stripe.com/bJe00k8A475gdENcMKbsc0i?locale=pt-BR">Quero a sessão de 1 hora <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          <a class="btn comprar" href="https://buy.stripe.com/bJe00k8A475gdENcMKbsc0i?locale=pt-BR">Quero a sessão de 30 min <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
           <p class="miudo">Depois de pagar, você escolhe o dia e o horário.</p>
         </div>
       </section>
@@ -309,7 +361,7 @@ img,svg{display:block;max-width:100%}
     <p>Sessão individual por vídeo. Não é terapia nem atendimento médico ou psicológico, não promete resultado e não substitui acompanhamento profissional.</p>
     <nav>
       <a href="privacidade.html">Privacidade</a>
-      <a href="https://condzmethod.com/evolucao/">Teste Evolução Mental</a>
+      <a href="/bio/">Canal Evolução diária</a>
       <a href="https://condzmethod.com/desafio/">Desafio de 21 dias</a>
       <a href="https://condzmethod.com/evolucao/creditos.html">Créditos das imagens</a>
     </nav>
